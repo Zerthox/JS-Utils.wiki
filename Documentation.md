@@ -6,7 +6,7 @@
 "example sentence".capitalize(); // returns "Example sentence"
 ```
 
-### CapitalizeAll `s.capitalizeAll()` *(Not implemented)*
+### CapitalizeAll `s.capitalizeAll()`
 >Capitalize all words in a string.  
 **Arguments**: `none`
 ```js
