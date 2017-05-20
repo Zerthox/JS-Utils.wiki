@@ -14,7 +14,7 @@
 ```
 
 ### Classify `s.classify()`
->Make a sting lowercase and replace all spaces.  
+>Make a string lowercase and replace all spaces.  
 **Arguments**: `none`
 ```js
 "Example class".classify(); // returns "example-class"
