@@ -9,7 +9,7 @@ n.cap(5); // returns 5
 ```
 
 ### Range `s.range(min, max)`
->Limit a number to a range. Returns `max` if the number is higher and `min` if the number is lower.  
+>Limit a number to a range. Returns `max` if the number is higher and `min` if it is is lower.  
 **Arguments:** `min`, `max`
 ```js
 var n = 10;
