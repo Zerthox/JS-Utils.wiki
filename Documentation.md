@@ -8,7 +8,7 @@ n.cap(20); // returns 10
 n.cap(5); // returns 5
 ```
 
-### Cap `s.range(min, max)`
+### Range `s.range(min, max)`
 >Limit a number to a range. Returns `max` if the number is higher and `min` if the number is lower.
 **Arguments:** `min`, `max`
 ```js
