@@ -3,16 +3,19 @@
 >Cap a number. Returns `max` if the number is higher.
 **Arguments:** `max`
 ```js
-10.cap(20); // returns 10
-30.cap(20); // returns 20
+var n = 10;
+n.cap(20); // returns 10
+n.cap(5); // returns 5
 ```
 
 ### Cap `s.range(min, max)`
 >Limit a number to a range. Returns `max` if the number is higher and `min` if the number is lower.
 **Arguments:** `min`, `max`
 ```js
-15.range(10, 20); // returns 15
-5.range(10, 20); // returns 10
+var n = 10;
+n.range(15, 20); // returns 15
+n.range(0, 5); // returns 5
+n.range(0, 15); // returns 10
 ```
 
 ---
