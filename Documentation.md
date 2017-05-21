@@ -1,3 +1,22 @@
+# Numbers
+### Cap `s.cap(max)`
+>Cap a number. Returns `max` if the number is higher.
+**Arguments:** `max`
+```js
+10.cap(20); // returns 10
+30.cap(20); // returns 20
+```
+
+### Cap `s.range(min, max)`
+>Limit a number to a range. Returns `max` if the number is higher and `min` if the number is lower.
+**Arguments:** `min`, `max`
+```js
+15.range(10, 20); // returns 15
+5.range(10, 20); // returns 10
+```
+
+---
+
 # Strings
 ### Capitalize `s.capitalize()`
 >Make the first character of a string uppercase.  
