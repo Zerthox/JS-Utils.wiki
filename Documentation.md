@@ -1,6 +1,6 @@
 # Numbers
 ### Cap `s.cap(max)`
->Cap a number. Returns `max` if the number is higher.
+>Cap a number. Returns `max` if the number is higher.  
 **Arguments:** `max`
 ```js
 var n = 10;
@@ -9,7 +9,7 @@ n.cap(5); // returns 5
 ```
 
 ### Range `s.range(min, max)`
->Limit a number to a range. Returns `max` if the number is higher and `min` if the number is lower.
+>Limit a number to a range. Returns `max` if the number is higher and `min` if the number is lower.  
 **Arguments:** `min`, `max`
 ```js
 var n = 10;
