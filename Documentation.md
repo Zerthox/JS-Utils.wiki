@@ -1,7 +1,7 @@
 # Numbers
 ### Cap `s.cap(max)`
 >Cap a number. Returns `max` if the number is higher.  
-**Arguments:** `max`
+**Arguments:** `max: float`
 ```js
 var n = 10;
 n.cap(20); // returns 10
@@ -10,7 +10,7 @@ n.cap(5); // returns 5
 
 ### Range `s.range(min, max)`
 >Limit a number to a range. Returns `max` if the number is higher and `min` if it is is lower.  
-**Arguments:** `min`, `max`
+**Arguments:** `min: float`, `max: float`
 ```js
 var n = 10;
 n.range(15, 20); // returns 15
