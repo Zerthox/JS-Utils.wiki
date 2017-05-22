@@ -76,7 +76,7 @@ a.contains("test"); // returns true
 a.contains("nothing"); // returns false
 ```
 
-### Each `a.each(function(index, value) {});`
+### Each `a.each(function(index, value) {})`
 >Iterate over each value in an array. Sets `this` to the current value and passes `index` and `value` to the function `f`.  
 **Arguments:** `f: function`
 ```js
