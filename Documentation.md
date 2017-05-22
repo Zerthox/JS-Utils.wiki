@@ -58,7 +58,7 @@ n.range(0, 15); // returns 10
 "example".remove("e"); // returns "xampl"
 ```
 
-### ReplaceAll `s.replace(s, r)`
+### ReplaceAll `s.replaceAll(s, r)`
 >Replace the string or regex `s` with the string `r`. Replaces all occurencies.  
 **Arguments**: `s: string/regex`, `r: string`
 ```js
