@@ -76,7 +76,7 @@ a.contains("test"); // returns true
 a.contains("nothing"); // returns false
 ```
 
-### Each `a.each(function(index, value) {})`
+### Each `a.each(function(i, v) {})`
 >Iterate over each value in an array. Sets `this` to the current value and passes `index` and `value` to the function `f`.  
 **Arguments:** `f: function`
 ```js
@@ -137,7 +137,7 @@ var o = {name: "test", boolean: false, numbers: [0, 1, 2]};
 o.find("test"); // returns ["name"]
 ```
 
-### Each `o.each(function(key, value) {})`
+### Each `o.each(function(k, v) {})`
 >Iterate over each key in an object. Sets `this` to the current value and passes `key` and `value` to the function `f`.  
 **Arguments:** `f: function`
 ```js
