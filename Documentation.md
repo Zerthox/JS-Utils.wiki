@@ -164,3 +164,22 @@ o.each(function (key, value) {
 var o = {name: "test", boolean: false, numbers: [0, 1, 2]};
 o.keys(); //returns ["name", "boolean", "numbers"]
 ```
+
+---
+
+# Math Functions
+### Iterative Factorial `Math.factorial(n)`
+>Get the factorial of the number `n`. Iterative implementation.  
+**Arguments:** `n: integer`
+```js
+Math.factorial(4); // returns 24
+Math.fact(4); // returns 24
+```
+
+### Recursive Factorial `Math.factorialrec(n)`
+>Get the factorial of the number `n`. Recursive implementation.  
+**Arguments:** `n: integer`
+```js
+Math.factorialrec(4); // returns 24
+Math.factrec(4); // returns 24
+```
