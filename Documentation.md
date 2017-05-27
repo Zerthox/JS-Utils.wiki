@@ -21,6 +21,14 @@ n.range(0, 15); // returns 10
 ---
 
 # Strings
+### Calc `s.calc()`
+>Calculate the value of a formula stored in a string. Makes sure the formula starts with a number before executing.  
+**Arguments:** `none`
+```js
+"1+2".calc(); // returns 3
+"alert('Abuse!')".calc(); // returns undefined
+```
+
 ### Capitalize `s.capitalize()`
 >Make the first character of a string uppercase.  
 **Arguments:** `none`
