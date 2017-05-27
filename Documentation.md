@@ -22,7 +22,7 @@ n.range(0, 15); // returns 10
 
 # Strings
 ### Calc `s.calc()`
->Calculate the value of a formula stored in a string. Makes sure the formula starts with a number before executing.  
+>Calculate the value of a string formula. Makes sure it starts with a number before executing.  
 **Arguments:** `none`
 ```js
 "1+2".calc(); // returns 3
