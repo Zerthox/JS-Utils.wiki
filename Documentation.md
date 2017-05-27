@@ -25,7 +25,7 @@ n.range(0, 15); // returns 10
 >Calculate the value of a string formula. Makes sure it starts with a number before executing.  
 **Arguments:** `none`
 ```js
-"1+2".calc(); // returns 3
+"1 + 2".calc(); // returns 3
 "alert('Abuse!')".calc(); // returns undefined
 ```
 
