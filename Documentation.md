@@ -108,7 +108,7 @@ a.last(1); // returns "array"
 
 ### Remove `a.remove(s)`
 >Remove the value `s` from an array. Returns the altered array.  
-**Arguments:** `i: integer`
+**Arguments:** `s`
 ```js
 var a = ["test", "array"];
 a.remove("test"); // returns ["array"]
