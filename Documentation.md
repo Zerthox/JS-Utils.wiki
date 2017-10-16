@@ -75,14 +75,6 @@ n.range(0, 15); // returns 10
 ---
 
 # Arrays
-### Contains `a.contains(s)`
->Check if the array contains the value `s`. Returns `true` or `false`.  
-**Arguments:** `s`  
-```js
-var a = ["test", "array"];
-a.contains("test"); // returns true
-a.contains("nothing"); // returns false
-```
 
 ### Each `a.each(function(i, v) {})`
 >Iterate over each value in an array. Sets `this` to the current value and passes `index` and `value` to the function `f`.  
