@@ -171,14 +171,14 @@ o.keys(); //returns ["name", "boolean", "numbers"]
 
 # Math Functions
 ### Factorial `Math.factorial(n)`
->Get the factorial of the number `n`. 
+>Get the factorial of the number `n`.  
 **Arguments:** `n: integer`
 ```js
 Math.factorial(4); // returns 24
 ```
 
 ### Binomial `Math.binomial(n)`
->Get the binomial coefficient of the number `n` choose the number `k`.
+>Get the binomial coefficient of the number `n` choose the number `k`.  
 **Arguments:** `n: integer`, `k: integer`
 ```js
 Math.binomial(6, 2); // returns 15
